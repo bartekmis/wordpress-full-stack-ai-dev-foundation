@@ -1,0 +1,13 @@
+/vendor/
+/.env
+/web/wp/
+/web/app/mu-plugins/
+/web/app/plugins/
+/web/app/uploads/
+/web/app/cache/
+/web/app/upgrade/
+/web/app/themes/app-theme/vendor/
+/web/assets
+
+.DS_Store
+*.log

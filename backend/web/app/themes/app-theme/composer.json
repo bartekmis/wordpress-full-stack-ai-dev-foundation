@@ -1,0 +1,39 @@
+{
+  "name": "starter/app-theme",
+  "type": "wordpress-theme",
+  "license": "MIT",
+  "description": "Custom WordPress theme - Sage starter + Carbon Fields.",
+  "keywords": ["wordpress", "sage"],
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "php": "^8.1",
+    "htmlburger/carbon-fields": "^3.6",
+    "roots/acorn": "^4.0"
+  },
+  "require-dev": {
+    "squizlabs/php_codesniffer": "^3.10"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "scripts": {
+    "lint": [
+      "phpcs --extensions=php --standard=PSR12 app"
+    ]
+  },
+  "extra": {
+    "acorn": {
+      "providers": [
+        "App\\Providers\\ThemeServiceProvider"
+      ]
+    }
+  }
+}

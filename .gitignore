@@ -1,0 +1,23 @@
+.DS_Store
+.idea/
+.claude/
+.vscode/
+*.log
+
+# Backend
+backend/vendor/
+backend/.env
+backend/web/wp/
+backend/web/app/mu-plugins/
+backend/web/app/plugins/
+backend/web/app/uploads/
+backend/web/app/cache/
+backend/web/app/upgrade/
+backend/web/app/themes/app-theme/vendor/
+
+# Symlink to frontend - generated locally
+backend/web/assets
+
+# Frontend
+frontend/node_modules/
+frontend/dist/

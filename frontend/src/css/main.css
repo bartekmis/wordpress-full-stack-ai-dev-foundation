@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-transparent: var(--transparent);
+  --color-white: var(--white);
+  --color-black: var(--black);
+  --color-offWhite: var(--offWhite);
+  --color-grey: var(--grey);
+  --color-lightGrey: var(--lightGrey);
+  --color-darkGrey: var(--darkGrey);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+
+  --spacing-*: initial;
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+  --spacing-32: 128px;
+  --spacing-48: 192px;
+  --spacing-64: 256px;
+
+  --breakpoint-*: initial;
+  --breakpoint-sm: 430px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 991px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1440px;
+
+  --font-sans: 'Inter', 'Helvetica', 'Arial', sans-serif;
+}
+
+:root {
+  --transparent: transparent;
+  --white: #ffffff;
+  --black: #111111;
+  --offWhite: #f7f7f5;
+  --grey: #7a7a7a;
+  --lightGrey: #e5e5e5;
+  --darkGrey: #333333;
+  --primary: #1a73e8;
+  --accent: #f5a623;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-black bg-white;
+  }
+}
+
+@utility container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  max-width: 1200px;
+}
+
+@utility container-large {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  max-width: 1440px;
+}
+
+@utility container-small {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  max-width: 800px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-sm font-medium transition;
+  }
+
+  .btn--primary {
+    @apply bg-primary text-white hover:bg-black;
+  }
+
+  .btn--secondary {
+    @apply bg-transparent text-black border border-black hover:bg-black hover:text-white;
+  }
+}
